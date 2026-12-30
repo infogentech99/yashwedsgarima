@@ -239,33 +239,35 @@ export default function Home() {
         <div className="bg-[url('/sky-mountains.webp')] bg-no-repeat bg-cover pt-10 pb-40">
           <ParchmentScroll className="md:mt-20 mt-10">
             <div className="flex max-w-[450px] flex-col items-center gap-4 md:gap-3.5 text-center text-[#46270e]">
-              
               <p className="m-0 text-[24px] leading-[1.4] tracking-[0.03em] text-[#806044] playfair-display">
-                A celebration of love is just around the corner, and it wouldn't be complete without you!
+                A celebration of love is just around the corner, and it wouldn't
+                be complete without you!
               </p>
 
-              {/* <p className="m-0 text-[20px] leading-[1.4] tracking-[0.03em] text-[#5A4D33] jacques-francois-regular">
-              Late Shri Mehtab Singh Juneja & Late Smt. Laxmi Devi Juneja,
-            </p> */}
-
               <p className="m-0 text-[24px] leading-[1.3] tracking-[0.03em] text-[#806044] playfair-display">
-                Come be a part of our happiness as we create wonderful memories filled with joyful moments, soulful music, laughter, and dancing. Your presence will make every celebration even more special.
+                Come be a part of our happiness as we create wonderful memories
+                filled with joyful moments, soulful music, laughter, and
+                dancing. Your presence will make every celebration even more
+                special.
               </p>
 
               <p className="m-0 text-[24px] leading-[1.4] tracking-[0.03em] text-[#806044] playfair-display">
                 Blessings of Late Sh. Mukesh Kumar Sharma
               </p>
 
-             
               <p className="text-[24px] leading-[1.4] tracking-[0.03em] text-[#806044] playfair-display">
                 And with
               </p>
               <p className=" text-[24px] leading-[1.2] tracking-[0.03em] text-[#806044] playfair-display">
                 With Love & Gratitude,
               </p>
-             
+
               <p className=" text-[24px] leading-[1.3] text-[#806044] playfair-display">
-                Smt. Sangeeta Sharma,<br/>Sapna Sharma, Vishal Sharma,<br/>Chandni Sharma, Puneet Sharma.
+                Smt. Sangeeta Sharma,
+                <br />
+                Sapna Sharma, Vishal Sharma,
+                <br />
+                Chandni Sharma, Puneet Sharma.
               </p>
 
               <p className="m-0 text-[24px] leading-[1.4] tracking-[0.03em] text-[#806044] playfair-display">
@@ -273,7 +275,7 @@ export default function Home() {
               </p>
 
               <p className="m-0 text-[24px] leading-[1.4] tracking-[0.03em] text-[#806044] playfair-display">
-               Arainna and Kiaan.
+                Arainna and Kiaan.
               </p>
             </div>
           </ParchmentScroll>

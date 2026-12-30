@@ -17,7 +17,7 @@ export default function HeroSection({ sectionRef, progress, onMediaLoad }) {
       ref={sectionRef}
       className="relative h-[150svh] min-h-[1500px] w-full overflow-hidden sm:h-auto sm:min-h-0"
     >
-       {/* Desktop Background Image */}
+      {/* Desktop Background Image */}
       <img
         src="/hero-river.webp"
         alt="Moonlit mountain valley and lotus river"
@@ -37,26 +37,26 @@ export default function HeroSection({ sectionRef, progress, onMediaLoad }) {
         }`}
       />
       {/* Desktop Second Image */}
-<img
-  src="/hero-river2.webp"
-  alt=""
-  aria-hidden="true"
-  onLoad={onMediaLoad}
-  className={`hidden sm:block absolute inset-0 h-auto min-h-0 w-full object-fill transition-opacity duration-700 ${
-    showSecondImage ? "opacity-100" : "opacity-0"
-  }`}
-/>
+      <img
+        src="/hero-river2.webp"
+        alt=""
+        aria-hidden="true"
+        onLoad={onMediaLoad}
+        className={`hidden sm:block absolute inset-0 h-auto min-h-0 w-full object-fill transition-opacity duration-700 ${
+          showSecondImage ? "opacity-100" : "opacity-0"
+        }`}
+      />
 
-{/* Mobile Second Image */}
-<img
-  src="/mobile_hero-river2.webp"
-  alt=""
-  aria-hidden="true"
-  onLoad={onMediaLoad}
-  className={`block sm:hidden absolute inset-0 h-[150svh] min-h-[1500px] w-full object-cover object-center transition-opacity duration-700 ${
-    showSecondImage ? "opacity-100" : "opacity-0"
-  }`}
-/>
+      {/* Mobile Second Image */}
+      <img
+        src="/mobile_hero-river2.webp"
+        alt=""
+        aria-hidden="true"
+        onLoad={onMediaLoad}
+        className={`block sm:hidden absolute inset-0 h-[150svh] min-h-[1500px] w-full object-cover object-center transition-opacity duration-700 ${
+          showSecondImage ? "opacity-100" : "opacity-0"
+        }`}
+      />
       <div
         className="pointer-events-none absolute left-1/2 z-[3] w-[44%] -translate-y-[55svh] origin-[50%_84%] will-change-[transform,top] sm:w-[36%] sm:translate-y-0"
         style={{
@@ -109,6 +109,18 @@ export default function HeroSection({ sectionRef, progress, onMediaLoad }) {
         }}
       />
       <div
+        className={`pointer-events-none absolute left-1/2 top-[3%] z-[4] w-[clamp(80px,12vw,160px)] -translate-x-1/2 transition-opacity duration-700 ${
+          showSecondImage ? "opacity-100" : "opacity-0"
+        }`}
+      >
+        <img
+          src="/logo_c.png"
+          alt="Wedding logo"
+          onLoad={onMediaLoad}
+          className="block h-auto w-full"
+        />
+      </div>
+      <div
         className={`pointer-events-none absolute inset-x-0 bottom-[8%] z-[4] px-4 text-center transition-opacity duration-700 ${
           showSecondImage ? "opacity-100" : "opacity-0"
         }`}
@@ -118,40 +130,43 @@ export default function HeroSection({ sectionRef, progress, onMediaLoad }) {
           निर्विघ्नं कुरु मे देव, सर्वकार्येषु सर्वदा
         </p>
         <p className="my-3 text-[18px] leading-[1.4] tracking-[0.03em] text-white cormorant-upright-regular ">
-          Sharma Family cordially invites you to wedding ceremony of
+          Sharma Family Cordially Invites You To Wedding Ceremony Of
         </p>
- <img
-            src="/yash_name.png"
-            alt="Bride hand"
-            onLoad={onMediaLoad}
-            className="w-1/2 mx-auto"
-          />
-       
+
+        <img
+          src="/yash_name.png"
+          alt="Bride hand"
+          onLoad={onMediaLoad}
+          className="w-1/2 mx-auto"
+        />
+
         <p className=" text-[16px] leading-[1.4] tracking-[0.03em] text-white cormorant-upright-regular ">
-          S/o Shrimati Sangeeta Sharma and Late. Shri Mukesh Kumar Sharma
+          S/o Shrimati Sangeeta Sharma And Late. Shri Mukesh Kumar Sharma
         </p>
         <p className=" text-[16px] leading-[1.4] tracking-[0.03em] text-white cormorant-upright-regular ">
-          Grand S/o Late Shrimati Bhagirathi Sharma and Late Shri Laxmi Chand Sharma
+          Grand S/o Late Shrimati Bhagirathi Sharma And Late Shri Laxmi Chand
+          Sharma
         </p>
         <p className="mt-3 text-[20px] leading-[1.2] tracking-[0.03em] text-white ">
           And
         </p>
-         <img
-            src="/garima_name.png"
-            alt="Bride hand"
-            onLoad={onMediaLoad}
-            className="w-1/2 mx-auto"
-          />
+        <img
+          src="/garima_name.png"
+          alt="Bride hand"
+          onLoad={onMediaLoad}
+          className="w-1/2 mx-auto"
+        />
         <p className="m-0 text-[16px] leading-[1.4] text-white cormorant-upright-regular ">
-          D/o Shrimati Geeta Sharma and Shri Lalit Kumar Sharma
+          D/o Shrimati Geeta Sharma And Shri Lalit Kumar Sharma
         </p>
         <p className="m-0 text-[16px] leading-[1.4] text-white cormorant-upright-regular ">
-         Grand D/o-Late Shrimati Lata Sharma and Late. Shri Ramesh Chandra Sharma
+          Grand D/o-Late Shrimati Lata Sharma And Late. Shri Ramesh Chandra
+          Sharma
         </p>
 
-
-         <p className="m-0 text-[26px] leading-[1.5] text-white uppercase playfair-display mt-12">
-          30th <br/>January 2027
+        <p className="m-0 text-[26px] leading-[1.5] text-white uppercase playfair-display mt-12">
+          30th <br />
+          January 2027
         </p>
       </div>
     </section>
