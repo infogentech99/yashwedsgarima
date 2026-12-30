@@ -109,7 +109,7 @@ export default function HeroSection({ sectionRef, progress, onMediaLoad }) {
         }}
       />
       <div
-        className={`pointer-events-none absolute left-1/2 top-[3%] z-[4] w-[clamp(80px,12vw,160px)] -translate-x-1/2 transition-opacity duration-700 ${
+        className={`pointer-events-none absolute left-1/2 top-[3%] z-[4] w-30 -translate-x-1/2 transition-opacity duration-700 ${
           showSecondImage ? "opacity-100" : "opacity-0"
         }`}
       >

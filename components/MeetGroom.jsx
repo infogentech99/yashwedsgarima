@@ -99,7 +99,7 @@ export default function MeetGroom({
           transform: `translate3d(-50%, ${textShift}px, 0)`,
         }}
       >
-        <h1 className="font-cormorant m-0 text-[16px] font-normal uppercase leading-[1.08] tracking-[0.06em] text-[#364b6e]">
+        <h1 className="font-cormorant m-0 text-[18px] font-semibold uppercase leading-[1.08] tracking-[0.06em] text-[#364b6e]">
           Meet the
           <br />
           Groom

@@ -318,7 +318,7 @@ export default function MarriageCountdown({
         <h2 className="great-vibes-regular m-0 text-4xl  text-[#553c1b] sm:tracking-[0.22em]">
           Countdown
         </h2>
-        <p className="cormorant-upright-regular mb-[clamp(18px,2.4vw,28px)] mt-1.5 text-[clamp(10px,0.95vw,12.5px)] font-medium uppercase tracking-[0.18em] text-[#7c623d] sm:tracking-[0.22em]">
+        <p className="cormorant-upright-regular mb-[clamp(18px,2.4vw,28px)] mt-1.5 text-[13px] font-medium uppercase tracking-[0.18em] text-black sm:tracking-[0.22em]">
           A TIMELESS MOMENT AWAITS US
         </p>
 
@@ -383,7 +383,7 @@ export default function MarriageCountdown({
                   }}
                 />
               </div>
-              <span className="font-montserrat text-center text-[clamp(9px,0.95vw,11.5px)] font-medium uppercase leading-[1.25] tracking-[0.05em] text-[#775d39] sm:whitespace-nowrap sm:tracking-[0.12em]">
+              <span className="text-center text-[10px] font-montserrat font-medium uppercase  text-[#000] sm:whitespace-nowrap sm:tracking-[0.12em]">
                 {item.label}
               </span>
             </div>
@@ -398,7 +398,7 @@ export default function MarriageCountdown({
       {/* Hands meeting from left and right */}
       <div className="relative z-[12] mt-[clamp(10px,1.5vw,18px)] aspect-[100/40] w-full sm:aspect-[100/34]">
         <div
-          className="pointer-events-none absolute bottom-[13%] left-0 z-[4] w-[70%] will-change-[transform,opacity]"
+          className="pointer-events-none absolute bottom-[0%] left-0 z-[4] w-[70%] will-change-[transform,opacity]"
           style={{
             opacity: Math.min(1, handsProgress * 1.35),
             transform: `translate3d(${leftHandShift}vw, 0, 0)`,

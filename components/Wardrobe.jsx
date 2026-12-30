@@ -67,7 +67,7 @@ export default function Wardrobe() {
         >
           Wardrobe Guide
         </h2>
-        <p className="md:text-xl text-[15px] text-[#775A19] cormorant-upright-regular text-center">
+        <p className="md:text-xl text-[15px] text-black cormorant-upright-regular text-center">
           Dress in your favorite festive colors and celebrate love!
         </p>
       </div>

@@ -69,7 +69,7 @@ export default function MeetBride({ sectionRef, progress, onMediaLoad }) {
           transform: `translate3d(-50%, ${textShift}px, 0)`,
         }}
       >
-        <h2 className="font-cormorant m-0 text-[16px] font-normal uppercase leading-[1.08] tracking-[0.06em] text-[#364b6e]">
+        <h2 className="font-cormorant m-0 text-[18px] font-semibold uppercase leading-[1.08] tracking-[0.06em] text-[#364b6e]">
           Meet the
           <br />
           Bride
@@ -83,8 +83,8 @@ export default function MeetBride({ sectionRef, progress, onMediaLoad }) {
           transform: `translate3d(-50%, ${textShift}px, 0)`,
         }}
       >
-        <p className="font-cormorant m-0 mb-0.5 text-[15px] font-semibold tracking-[0.03em] text-[#364b6e] sm:mb-1">
-          Garima Sharma
+        <p className="font-playfair m-0 mb-0.5 text-[15px] font-semibold text-[#364b6e] sm:mb-1">
+          Garima Sharma 
         </p>
         <p className="font-playfair m-0 text-[11px] leading-[1.42] text-[#5d6f89] sm:leading-[1.45]">
           A beautiful soul filled<br/>

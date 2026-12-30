@@ -20,7 +20,7 @@ export default function AllLove({
           <h2 className="great-vibes-regular m-0 mb-[clamp(6px,1vw,12px)] text-3xl font-medium tracking-[0.16em] text-[#544026] sm:tracking-[0.18em]">
             With All Our Love
           </h2>
-          <p className="cormorant-upright-regular m-0 text-[15px]  text-[#6f593b]">
+          <p className="cormorant-upright-regular m-0 text-[15px]  text-black">
             Thank you for sharing in our joy and making our celebration
             unforgettable.
             <br className="hidden sm:inline" /> Your love, blessings and
