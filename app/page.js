@@ -6,16 +6,19 @@ import MeetGroom from "../components/MeetGroom";
 import MeetBride from "../components/MeetBride";
 import MarriageCountdown from "../components/MarriageCountdown";
 import WeddingJourney from "../components/WeddingJourney";
-import CoupleMessage from "../components/CoupleMessage";
-
+import AllLove from "../components/AllLove";
+// import CoupleMessage from "../components/CoupleMessage";
+import Story from "../components/Story";
+import Wardrobe from "../components/Wardrobe";
+import Venue from "../components/Venue";
+import ParchmentScroll from "../components/ParchmentScroll/ParchmentScroll";
 function smoothStep(value, min, max) {
   const t = Math.min(1, Math.max(0, (value - min) / (max - min)));
   return t * t * (3 - 2 * t);
 }
 
 export default function Home() {
-
-const audioRef = useRef(null);
+  const audioRef = useRef(null);
   const [started, setStarted] = useState(false);
   const [playing, setPlaying] = useState(false);
 
@@ -74,12 +77,6 @@ const audioRef = useRef(null);
     };
   }, [started]);
 
-
-
-
-
-
-
   const heroRef = useRef(null);
   const groomRef = useRef(null);
   const brideRef = useRef(null);
@@ -117,11 +114,15 @@ const audioRef = useRef(null);
       const journeyRect = journeyEl.getBoundingClientRect();
       const journeyProgress = Math.max(
         0,
-        Math.min(1, (vh - journeyRect.top) / Math.max(1, journeyRect.height))
+        Math.min(1, (vh - journeyRect.top) / Math.max(1, journeyRect.height)),
       );
 
       setScrollState({
-        heroBoat: smoothStep(-heroRect.top, 0, Math.max(1, heroRect.height * 0.72)),
+        heroBoat: smoothStep(
+          -heroRect.top,
+          0,
+          Math.max(1, heroRect.height * 0.72),
+        ),
         topCloud: smoothStep(vh * 1.1 - groomRect.top, 0, vh * 0.6),
         groom: smoothStep(vh * 0.95 - groomRect.top, 0, vh * 0.45),
         bride: smoothStep(vh * 0.95 - brideRect.top, 0, vh * 0.45),
@@ -148,9 +149,7 @@ const audioRef = useRef(null);
 
   return (
     <>
-    
-    
-    <button
+      <button
         onClick={(e) => {
           e.stopPropagation();
           started ? toggleMusic() : startMusic();
@@ -160,13 +159,7 @@ const audioRef = useRef(null);
         {playing ? "⏸" : "▶"}
       </button>
 
-      <audio
-        ref={audioRef}
-        src="/song.mp3"
-        loop
-        preload="auto"
-        playsInline
-      />
+      <audio ref={audioRef} src="/song.mp3" loop preload="auto" playsInline />
 
       <div className="fixed bottom-20 right-2 z-50 flex flex-col items-center">
         <button
@@ -201,47 +194,99 @@ const audioRef = useRef(null);
           </span>
         </button>
       </div>
-    
-  
-    <main className="w-full overflow-x-clip bg-white">
-      <HeroSection
-        sectionRef={heroRef}
-        progress={scrollState.heroBoat}
-        onMediaLoad={notifyResize}
-      />
 
-      <MeetGroom
-        sectionRef={groomRef}
-        cloudProgress={scrollState.topCloud}
-        progress={scrollState.groom}
-        onMediaLoad={notifyResize}
-      />
+      <main className="w-full overflow-x-clip bg-white">
+        <HeroSection
+          sectionRef={heroRef}
+          progress={scrollState.heroBoat}
+          onMediaLoad={notifyResize}
+        />
 
-      <MeetBride
-        sectionRef={brideRef}
-        progress={scrollState.bride}
-        onMediaLoad={notifyResize}
-      />
+        <MeetGroom
+          sectionRef={groomRef}
+          cloudProgress={scrollState.topCloud}
+          progress={scrollState.groom}
+          onMediaLoad={notifyResize}
+        />
 
-      <MarriageCountdown
-        sectionRef={countdownRef}
-        topCloudProgress={scrollState.brideCloud}
-        bottomCloudProgress={scrollState.journeyCloud}
-        progress={scrollState.countdown}
-        handsProgress={scrollState.hands}
-        onMediaLoad={notifyResize}
-      />
+        <MeetBride
+          sectionRef={brideRef}
+          progress={scrollState.bride}
+          onMediaLoad={notifyResize}
+        />
 
-      <WeddingJourney
-        sectionRef={journeyRef}
-        loveProgress={scrollState.love}
-        coupleProgress={scrollState.couple}
-        timelineProgress={scrollState.timeline}
-        onMediaLoad={notifyResize}
-      />
+        <MarriageCountdown
+          sectionRef={countdownRef}
+          topCloudProgress={scrollState.brideCloud}
+          bottomCloudProgress={scrollState.journeyCloud}
+          progress={scrollState.countdown}
+          handsProgress={scrollState.hands}
+          onMediaLoad={notifyResize}
+        />
 
-      <CoupleMessage onMediaLoad={notifyResize} />
-    </main>
-      </>
+        <div className="bg-[url('/wedding_bottom.webp')] bg-no-repeat bg-cover">
+          <WeddingJourney
+            sectionRef={journeyRef}
+            loveProgress={scrollState.love}
+            coupleProgress={scrollState.couple}
+            timelineProgress={scrollState.timeline}
+            onMediaLoad={notifyResize}
+          />
+          <Story />
+          <Wardrobe />
+        </div>
+
+        <div className="bg-[url('/sky-mountains.webp')] bg-no-repeat bg-cover pt-10 pb-40">
+          <ParchmentScroll className="md:mt-20 mt-10">
+            <div className="flex max-w-[450px] flex-col items-center gap-4 md:gap-3.5 text-center text-[#46270e]">
+              
+              <p className="m-0 text-[24px] leading-[1.4] tracking-[0.03em] text-[#806044] playfair-display">
+                A celebration of love is just around the corner, and it wouldn't be complete without you!
+              </p>
+
+              {/* <p className="m-0 text-[20px] leading-[1.4] tracking-[0.03em] text-[#5A4D33] jacques-francois-regular">
+              Late Shri Mehtab Singh Juneja & Late Smt. Laxmi Devi Juneja,
+            </p> */}
+
+              <p className="m-0 text-[24px] leading-[1.3] tracking-[0.03em] text-[#806044] playfair-display">
+                Come be a part of our happiness as we create wonderful memories filled with joyful moments, soulful music, laughter, and dancing. Your presence will make every celebration even more special.
+              </p>
+
+              <p className="m-0 text-[24px] leading-[1.4] tracking-[0.03em] text-[#806044] playfair-display">
+                Blessings of Late Sh. Mukesh Kumar Sharma
+              </p>
+
+             
+              <p className="text-[24px] leading-[1.4] tracking-[0.03em] text-[#806044] playfair-display">
+                And with
+              </p>
+              <p className=" text-[24px] leading-[1.2] tracking-[0.03em] text-[#806044] playfair-display">
+                With Love & Gratitude,
+              </p>
+             
+              <p className=" text-[24px] leading-[1.3] text-[#806044] playfair-display">
+                Smt. Sangeeta Sharma,<br/>Sapna Sharma, Vishal Sharma,<br/>Chandni Sharma, Puneet Sharma.
+              </p>
+
+              <p className="m-0 text-[24px] leading-[1.4] tracking-[0.03em] text-[#806044] playfair-display">
+                Humale Mamu ki shaadi mein zalul zalul aana.
+              </p>
+
+              <p className="m-0 text-[24px] leading-[1.4] tracking-[0.03em] text-[#806044] playfair-display">
+               Arainna and Kiaan.
+              </p>
+            </div>
+          </ParchmentScroll>
+
+          <AllLove
+            loveProgress={scrollState.love}
+            coupleProgress={scrollState.couple}
+            onMediaLoad={notifyResize}
+          />
+        </div>
+
+        <Venue />
+      </main>
+    </>
   );
 }

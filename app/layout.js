@@ -12,19 +12,19 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata= {
-  metadataBase: new URL("https://shivji-demo.vercel.app/"),
+  metadataBase: new URL("https://yashwedsgarima.vercel.app/"),
 
   openGraph: {
-    title: "shivji",
-    description: "Join as they begin their forever. 31 Jan, 1 & 2 Feb 2027",
-    url: "https://shivji-demo.vercel.app/",
+    title: "Yash weds Garima",
+    description: "Join as they begin their forever. 28, 29 & 31 Jan 2027",
+    url: "https://yashwedsgarima.vercel.app/",
     siteName: "InviteArc",
     images: [
       {
         url: "/og.jpg",
         width: 1200,
         height: 630,
-        alt: "shivji",
+        alt: "Yash weds Garima",
       }, 
     ],
     type: "website",
@@ -33,13 +33,13 @@ export const metadata= {
 
   twitter: {
     card: "summary_large_image",
-    title: "shivji",
-    description: "Join as they begin their forever. 31 Jan, 1 & 2 Feb 2027",
+    title: "Yash weds Garima",
+    description: "Join as they begin their forever. 28, 29 & 31 Jan 2027",
     images: ["/og.jpg"],
   },
 
  other: {
-    "og:image:secure_url": "https://shivji-demo.vercel.app/og.jpg",
+    "og:image:secure_url": "https://yashwedsgarima.vercel.app/og.jpg",
     "og:image:type": "image/jpg",
   },
 };

@@ -1,6 +1,8 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Upright:wght@300;400;500;600;700&display=swap');
 @import "tailwindcss";
 
 @theme {
@@ -10,11 +12,26 @@
 }
 
 .font-cormorant,
-.font-playfair,
+
 .font-montserrat {
   font-optical-sizing: auto;
   font-style: normal;
 }
+
+
+.montserrat {
+  font-family: "Montserrat", sans-serif;}
+
+  .playfair-display {
+  font-family: "Playfair Display", serif;}
+
+
+
+  .great-vibes-regular {
+  font-family: "Great Vibes", cursive;}
+
+  .cormorant-upright-regular {
+  font-family: "Cormorant Upright", serif;}
 
 /*This is a Tailwind CSS v4 feature.
 
@@ -291,49 +308,213 @@ It allows you to define custom theme variables that Tailwind can use.*/
 }
 
 
-/* It :
-1.controls Loading google fonts
-2. Defining custom Tailwind CSS font utilities.
-3. Setting default styles for the entire application.
-4. Creatung custom animations using @keyframes
-5. Applying those animations through reusable CSS classes.
-But,
-Here focused on:
-creating a smooth, animated wedding website. For example, clouds move, water flows, a boat gently bobs, the moon glows, and decorative elements float.
-~Url : 
-family=Cormorant+Garamond: font Family name.
-ital: Requests italic fonts styles.
-wght@0,300..700: Requests normal font weights from 300 to 700.
-1,300..700: Requests italic font weights from 300 to 700.
-display=swap: Displays a fallback font first, then swaps to the downloaded font when available.
+@keyframes handBreath {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-2px) scale(1.008);
+  }
+}
 
-Weight	Meaning
-300	Light
-400	Regular
-500	Medium
-600	Semi-bold
-700	Bold
-
-~Tailwind css font utilities
-- --font-cormorant is a custom CSS variable.
-- "Cormorant Garamond" is the font you want.
-- serif is the fallback font.
-
-~@keyframes: defines how an element should change over time.
-How keyframes work
-0%
-Starting position
-
-50%
-Moves upward
-
-100%
-Returns to start
-
-~ Points:
-- @keyframes = Defines the animation.
-- .anim-boat-bob = Applies the animation.
-- className="anim-boat-bob" = Uses the animation in React.
+.anim-hand-breath {
+  transform-origin: center bottom;
+  animation: handBreath 3.5s ease-in-out infinite;
+}
 
 
-*/
+
+@keyframes unrollParchmentSheet {
+  0% {
+    clip-path: inset(50% 0% 50% 0%);
+  }
+  100% {
+    clip-path: inset(4.5% 0% 4.5% 0%);
+  }
+}
+
+@keyframes moveTopRollerUp {
+  0% {
+    transform: translateY(var(--roller-travel, 444px));
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes moveBottomRollerDown {
+  0% {
+    transform: translateY(calc(-1 * var(--roller-travel, 444px)));
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes releaseBarrelThickness {
+  0% {
+    transform: scaleY(0.88);
+  }
+  100% {
+    transform: scaleY(0.6);
+  }
+}
+
+@keyframes rollLinesTop {
+  0% {
+    transform: translateY(-12px);
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes rollLinesBottom {
+  0% {
+    transform: translateY(12px);
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes revealGoldFlourish {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.layer-parchment {
+  z-index: 1;
+  overflow: hidden;
+}
+.layer-foreground {
+  z-index: 2;
+}
+
+[data-state="animate"] .layer-parchment {
+  will-change: clip-path;
+  animation: unrollParchmentSheet var(--scroll-duration, 2.2s)
+    var(--scroll-easing, cubic-bezier(0.22, 0.92, 0.34, 1))
+    var(--scroll-delay, 0.25s) both;
+}
+
+[data-state="animate"] .roller-top,
+[data-state="animate"] .curl-shadow-top {
+  animation: moveTopRollerUp var(--scroll-duration, 2.2s)
+    var(--scroll-easing, cubic-bezier(0.22, 0.92, 0.34, 1))
+    var(--scroll-delay, 0.25s) both;
+}
+
+[data-state="animate"] .roller-bottom,
+[data-state="animate"] .curl-shadow-bottom {
+  animation: moveBottomRollerDown var(--scroll-duration, 2.2s)
+    var(--scroll-easing, cubic-bezier(0.22, 0.92, 0.34, 1))
+    var(--scroll-delay, 0.25s) both;
+}
+
+[data-state="animate"] .roller-barrel {
+  animation: releaseBarrelThickness var(--scroll-duration, 2.2s)
+    var(--scroll-easing, cubic-bezier(0.22, 0.92, 0.34, 1))
+    var(--scroll-delay, 0.25s) both;
+}
+
+[data-state="animate"] .wrap-lines-top {
+  animation: rollLinesTop var(--scroll-duration, 2.2s)
+    var(--scroll-easing, cubic-bezier(0.22, 0.92, 0.34, 1))
+    var(--scroll-delay, 0.25s) both;
+}
+
+[data-state="animate"] .wrap-lines-bottom {
+  animation: rollLinesBottom var(--scroll-duration, 2.2s)
+    var(--scroll-easing, cubic-bezier(0.22, 0.92, 0.34, 1))
+    var(--scroll-delay, 0.25s) both;
+}
+
+[data-state="animate"] .flourish-crest,
+[data-state="animate"] .flourish-corner {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: revealGoldFlourish calc(var(--scroll-duration, 2.2s) * 0.38)
+    cubic-bezier(0.22, 1, 0.36, 1)
+    calc(var(--scroll-delay, 0.25s) + var(--scroll-duration, 2.2s) * 0.6) both;
+}
+
+[data-state="opened"] .layer-parchment {
+  clip-path: inset(4.5% 0% 4.5% 0%);
+}
+[data-state="opened"] .roller-top,
+[data-state="opened"] .roller-bottom,
+[data-state="opened"] .curl-shadow-top,
+[data-state="opened"] .curl-shadow-bottom,
+[data-state="opened"] .wrap-lines-top,
+[data-state="opened"] .wrap-lines-bottom {
+  transform: none;
+}
+[data-state="opened"] .roller-barrel {
+  transform: scaleY(0.9);
+}
+[data-state="opened"] .flourish-crest,
+[data-state="opened"] .flourish-corner {
+  opacity: 1;
+  transform: none;
+}
+
+[data-state="closed"] .layer-parchment {
+  clip-path: inset(50% 0% 50% 0%);
+}
+[data-state="closed"] .roller-top,
+[data-state="closed"] .curl-shadow-top {
+  transform: translateY(var(--roller-travel, 444px));
+}
+[data-state="closed"] .roller-bottom,
+[data-state="closed"] .curl-shadow-bottom {
+  transform: translateY(calc(-1 * var(--roller-travel, 444px)));
+}
+[data-state="closed"] .roller-barrel {
+  transform: scaleY(0.96);
+}
+[data-state="closed"] .flourish-crest,
+[data-state="closed"] .flourish-corner {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-hand-breath {
+    animation: none;
+  }
+
+  [data-state="animate"] .layer-parchment {
+    animation: none;
+    will-change: auto;
+    clip-path: inset(4.5% 0% 4.5% 0%);
+  }
+
+  [data-state="animate"] .roller-top,
+  [data-state="animate"] .roller-bottom,
+  [data-state="animate"] .curl-shadow-top,
+  [data-state="animate"] .curl-shadow-bottom,
+  [data-state="animate"] .wrap-lines-top,
+  [data-state="animate"] .wrap-lines-bottom,
+  [data-state="animate"] .flourish-crest,
+  [data-state="animate"] .flourish-corner {
+    animation: none;
+    transition: none;
+    opacity: 1;
+    transform: none;
+  }
+
+  [data-state="animate"] .roller-barrel {
+    transform: scaleY(0.9);
+  }
+}

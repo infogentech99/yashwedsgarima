@@ -78,7 +78,7 @@ export default function MeetGroom({
       </div>
 
       <div
-        className="absolute bottom-0 right-[7%] z-[3] h-[82%] will-change-[transform,opacity]"
+        className="absolute bottom-0 top-[60%] right-[7%] z-[3] h-[82%] will-change-[transform,opacity]"
         style={{
           opacity: progress,
           transform: `translate3d(0, ${figureShift}px, 0)`,
@@ -93,13 +93,13 @@ export default function MeetGroom({
       </div>
 
       <div
-        className="absolute left-[55%] top-[16%] z-[4] text-center will-change-[transform,opacity] sm:left-[57%] sm:top-[17%]"
+        className="absolute left-[55%] top-[50%] z-[4] text-center will-change-[transform,opacity] sm:left-[57%] sm:top-[17%]"
         style={{
           opacity: progress,
           transform: `translate3d(-50%, ${textShift}px, 0)`,
         }}
       >
-        <h1 className="font-cormorant m-0 text-[clamp(14px,3.6vw,58px)] font-normal uppercase leading-[1.08] tracking-[0.06em] text-[#364b6e]">
+        <h1 className="font-cormorant m-0 text-[16px] font-normal uppercase leading-[1.08] tracking-[0.06em] text-[#364b6e]">
           Meet the
           <br />
           Groom
@@ -107,21 +107,17 @@ export default function MeetGroom({
       </div>
 
       <div
-        className="absolute left-[42%] top-[49%] z-[4] w-[min(285px,44vw)] text-center will-change-[transform,opacity] sm:left-[43%] sm:top-[50%] sm:w-[min(285px,38vw)]"
+        className="absolute left-[42%] top-[99%] z-[4] w-[min(285px,44vw)] text-center will-change-[transform,opacity] sm:left-[43%] sm:top-[50%] sm:w-[min(285px,38vw)]"
         style={{
           opacity: progress,
           transform: `translate3d(-50%, ${textShift}px, 0)`,
         }}
       >
-        <p className="font-playfair m-0 mb-0.5 text-[clamp(10.5px,1.55vw,25px)] font-semibold text-[#364b6e] sm:mb-1">
-          Aarav
+        <p className="font-playfair m-0 mb-0.5 text-[15px] font-semibold text-[#364b6e] sm:mb-1">
+          Yash Sharma
         </p>
-        <p className="font-playfair m-0 text-[clamp(8px,1.02vw,16px)] leading-[1.42] text-[#5d6f89] sm:leading-[1.45]">
-          A heart of gold, a spirit
-          <br />
-          of joy and a love that
-          <br />
-          knows no bounds.
+        <p className="font-playfair m-0 text-[11px] leading-[1.42] text-[#5d6f89] sm:leading-[1.45]">
+          A heart of gold, a spirit <br/> of joy and a love that <br/>knows no bounds.
         </p>
       </div>
     </section>

@@ -1,23 +1,64 @@
 "use client";
 
+import { useEffect, useState } from "react";
+
 export default function HeroSection({ sectionRef, progress, onMediaLoad }) {
   const boatTop = 86 - progress * 32;
   const boatScale = 1.04 - progress * 0.7;
+  const [showSecondImage, setShowSecondImage] = useState(false);
+
+  useEffect(() => {
+    const timeoutId = window.setTimeout(() => setShowSecondImage(true), 1500);
+    return () => window.clearTimeout(timeoutId);
+  }, []);
 
   return (
     <section
       ref={sectionRef}
-      className="relative min-h-[74svh] w-full overflow-hidden sm:min-h-0"
+      className="relative h-[150svh] min-h-[1500px] w-full overflow-hidden sm:h-auto sm:min-h-0"
     >
+       {/* Desktop Background Image */}
       <img
         src="/hero-river.webp"
         alt="Moonlit mountain valley and lotus river"
         onLoad={onMediaLoad}
-        className="block h-[74svh] min-h-[500px] w-full object-cover object-center sm:h-auto sm:min-h-0 sm:object-fill"
+        className={`hidden sm:block h-auto min-h-0 w-full object-fill transition-opacity duration-700 ${
+          showSecondImage ? "opacity-0" : "opacity-100"
+        }`}
       />
 
+      {/* Mobile Background Image */}
+      <img
+        src="/mobile_hero-river.webp"
+        alt="Moonlit mountain valley and lotus river"
+        onLoad={onMediaLoad}
+        className={`absolute inset-0 block sm:hidden h-[150svh] min-h-[1500px] w-full object-cover object-center transition-opacity duration-700 ${
+          showSecondImage ? "opacity-0" : "opacity-100"
+        }`}
+      />
+      {/* Desktop Second Image */}
+<img
+  src="/hero-river2.webp"
+  alt=""
+  aria-hidden="true"
+  onLoad={onMediaLoad}
+  className={`hidden sm:block absolute inset-0 h-auto min-h-0 w-full object-fill transition-opacity duration-700 ${
+    showSecondImage ? "opacity-100" : "opacity-0"
+  }`}
+/>
+
+{/* Mobile Second Image */}
+<img
+  src="/mobile_hero-river2.webp"
+  alt=""
+  aria-hidden="true"
+  onLoad={onMediaLoad}
+  className={`block sm:hidden absolute inset-0 h-[150svh] min-h-[1500px] w-full object-cover object-center transition-opacity duration-700 ${
+    showSecondImage ? "opacity-100" : "opacity-0"
+  }`}
+/>
       <div
-        className="pointer-events-none absolute left-1/2 z-[3] w-[44%] origin-[50%_84%] will-change-[transform,top] sm:w-[36%]"
+        className="pointer-events-none absolute left-1/2 z-[3] w-[44%] -translate-y-[55svh] origin-[50%_84%] will-change-[transform,top] sm:w-[36%] sm:translate-y-0"
         style={{
           top: `${boatTop}%`,
           transform: `translate3d(-50%, -84%, 0) scale(${boatScale})`,
@@ -53,12 +94,66 @@ export default function HeroSection({ sectionRef, progress, onMediaLoad }) {
 
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 bottom-0 z-[2] h-[16%]"
+        className="pointer-events-none absolute inset-x-0 bottom-0 z-[2] hidden h-[16%] sm:block"
         style={{
           background:
             "linear-gradient(to bottom, rgba(255, 255, 255, 0) 0%, rgba(255, 252, 246, 0.72) 58%, #ffffff 100%)",
         }}
       />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 bottom-0 z-[2] h-[16%] sm:hidden"
+        style={{
+          background:
+            "linear-gradient(to bottom, rgba(3, 14, 38, 0) 0%, rgba(3, 14, 38, 0.62) 100%)",
+        }}
+      />
+      <div
+        className={`pointer-events-none absolute inset-x-0 bottom-[8%] z-[4] px-4 text-center transition-opacity duration-700 ${
+          showSecondImage ? "opacity-100" : "opacity-0"
+        }`}
+      >
+        <p className="mt-3 text-[13px] md:text-[23px] font-semibold uppercase tracking-[0.1em] text-white montserrat">
+          || श्री गणेशाय नमः || <br /> * ॐ वक्रतुंड महाकाय, सूर्यकोटि समप्रभ
+          निर्विघ्नं कुरु मे देव, सर्वकार्येषु सर्वदा
+        </p>
+        <p className="my-3 text-[18px] leading-[1.4] tracking-[0.03em] text-white cormorant-upright-regular ">
+          Sharma Family cordially invites you to wedding ceremony of
+        </p>
+ <img
+            src="/yash_name.png"
+            alt="Bride hand"
+            onLoad={onMediaLoad}
+            className="w-1/2 mx-auto"
+          />
+       
+        <p className=" text-[16px] leading-[1.4] tracking-[0.03em] text-white cormorant-upright-regular ">
+          S/o Shrimati Sangeeta Sharma and Late. Shri Mukesh Kumar Sharma
+        </p>
+        <p className=" text-[16px] leading-[1.4] tracking-[0.03em] text-white cormorant-upright-regular ">
+          Grand S/o Late Shrimati Bhagirathi Sharma and Late Shri Laxmi Chand Sharma
+        </p>
+        <p className="mt-3 text-[20px] leading-[1.2] tracking-[0.03em] text-white ">
+          And
+        </p>
+         <img
+            src="/garima_name.png"
+            alt="Bride hand"
+            onLoad={onMediaLoad}
+            className="w-1/2 mx-auto"
+          />
+        <p className="m-0 text-[16px] leading-[1.4] text-white cormorant-upright-regular ">
+          D/o Shrimati Geeta Sharma and Shri Lalit Kumar Sharma
+        </p>
+        <p className="m-0 text-[16px] leading-[1.4] text-white cormorant-upright-regular ">
+         Grand D/o-Late Shrimati Lata Sharma and Late. Shri Ramesh Chandra Sharma
+        </p>
+
+
+         <p className="m-0 text-[26px] leading-[1.5] text-white uppercase playfair-display mt-12">
+          30th <br/>January 2027
+        </p>
+      </div>
     </section>
   );
 }

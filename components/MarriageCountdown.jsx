@@ -3,17 +3,66 @@
 import { useEffect, useRef, useState } from "react";
 import CloudCurtain, { CLOUD_MASKS } from "./CloudCurtain";
 
-const TARGET_DATE = new Date(2027, 1, 15, 1, 0, 0).getTime();
+const TARGET_DATE = new Date(2027, 0, 30, 1, 0, 0).getTime();
 const SCRATCH_CANVAS_SIZE = 260;
 
 const BACKDROP_CLOUDS = [
-  { src: "/cloud3.webp", left: "-10%", top: "2%", width: "40%", opacity: 0.55, from: "left" },
-  { src: "/cloud1.webp", left: "26%", top: "-4%", width: "36%", opacity: 0.42, from: "right" },
-  { src: "/cloud2.webp", left: "62%", top: "4%", width: "40%", opacity: 0.52, from: "right" },
-  { src: "/cloud2.webp", left: "-8%", top: "42%", width: "36%", opacity: 0.46, from: "left" },
-  { src: "/cloud1.webp", left: "68%", top: "44%", width: "36%", opacity: 0.48, from: "right" },
-  { src: "/cloud3.webp", left: "6%", bottom: "2%", width: "42%", opacity: 0.52, from: "left" },
-  { src: "/cloud2.webp", left: "54%", bottom: "0%", width: "42%", opacity: 0.52, from: "right" },
+  {
+    src: "/cloud3.webp",
+    left: "-10%",
+    top: "2%",
+    width: "40%",
+    opacity: 0.55,
+    from: "left",
+  },
+  {
+    src: "/cloud1.webp",
+    left: "26%",
+    top: "-4%",
+    width: "36%",
+    opacity: 0.42,
+    from: "right",
+  },
+  {
+    src: "/cloud2.webp",
+    left: "62%",
+    top: "4%",
+    width: "40%",
+    opacity: 0.52,
+    from: "right",
+  },
+  {
+    src: "/cloud2.webp",
+    left: "-8%",
+    top: "42%",
+    width: "36%",
+    opacity: 0.46,
+    from: "left",
+  },
+  {
+    src: "/cloud1.webp",
+    left: "68%",
+    top: "44%",
+    width: "36%",
+    opacity: 0.48,
+    from: "right",
+  },
+  {
+    src: "/cloud3.webp",
+    left: "6%",
+    bottom: "2%",
+    width: "42%",
+    opacity: 0.52,
+    from: "left",
+  },
+  {
+    src: "/cloud2.webp",
+    left: "54%",
+    bottom: "0%",
+    width: "42%",
+    opacity: 0.52,
+    from: "right",
+  },
 ];
 
 function getCountdownParts() {
@@ -24,10 +73,26 @@ function getCountdownParts() {
   const seconds = Math.floor((diff / 1000) % 60);
 
   return [
-    { key: "days", label: "LOTUS OF DAYS", value: String(days).padStart(2, "0") },
-    { key: "hours", label: "LOTUS OF HOURS", value: String(hours).padStart(2, "0") },
-    { key: "minutes", label: "LOTUS OF MINUTES", value: String(minutes).padStart(2, "0") },
-    { key: "seconds", label: "LOTUS OF SECONDS", value: String(seconds).padStart(2, "0") },
+    {
+      key: "days",
+      label: "LOTUS OF DAYS",
+      value: String(days).padStart(2, "0"),
+    },
+    {
+      key: "hours",
+      label: "LOTUS OF HOURS",
+      value: String(hours).padStart(2, "0"),
+    },
+    {
+      key: "minutes",
+      label: "LOTUS OF MINUTES",
+      value: String(minutes).padStart(2, "0"),
+    },
+    {
+      key: "seconds",
+      label: "LOTUS OF SECONDS",
+      value: String(seconds).padStart(2, "0"),
+    },
   ];
 }
 
@@ -40,7 +105,12 @@ export default function MarriageCountdown({
   onMediaLoad,
 }) {
   const canvasRefs = useRef({});
-  const drawingRef = useRef({ activeKey: null, lastX: 0, lastY: 0, strokes: 0 });
+  const drawingRef = useRef({
+    activeKey: null,
+    lastX: 0,
+    lastY: 0,
+    strokes: 0,
+  });
 
   const [scratchedMap, setScratchedMap] = useState({
     days: false,
@@ -80,7 +150,7 @@ export default function MarriageCountdown({
           SCRATCH_CANVAS_SIZE / 2,
           SCRATCH_CANVAS_SIZE / 2,
           0,
-          Math.PI * 2
+          Math.PI * 2,
         );
         ctx.clip();
         ctx.drawImage(
@@ -92,7 +162,7 @@ export default function MarriageCountdown({
           0,
           0,
           SCRATCH_CANVAS_SIZE,
-          SCRATCH_CANVAS_SIZE
+          SCRATCH_CANVAS_SIZE,
         );
         ctx.restore();
       });
@@ -133,7 +203,7 @@ export default function MarriageCountdown({
       0,
       0,
       SCRATCH_CANVAS_SIZE,
-      SCRATCH_CANVAS_SIZE
+      SCRATCH_CANVAS_SIZE,
     );
     let cleared = 0;
     let total = 0;
@@ -152,7 +222,12 @@ export default function MarriageCountdown({
     if (!canvas) return;
     e.currentTarget.setPointerCapture(e.pointerId);
     const pt = getCanvasPoint(canvas, e);
-    drawingRef.current = { activeKey: key, lastX: pt.x, lastY: pt.y, strokes: 1 };
+    drawingRef.current = {
+      activeKey: key,
+      lastX: pt.x,
+      lastY: pt.y,
+      strokes: 1,
+    };
     scratchAt(canvas, pt.x, pt.y, pt.x, pt.y);
   };
 
@@ -166,7 +241,7 @@ export default function MarriageCountdown({
       pt.x,
       pt.y,
       drawingRef.current.lastX,
-      drawingRef.current.lastY
+      drawingRef.current.lastY,
     );
     drawingRef.current.lastX = pt.x;
     drawingRef.current.lastY = pt.y;
@@ -240,14 +315,14 @@ export default function MarriageCountdown({
           transform: `translate3d(0, ${textShift}px, 0)`,
         }}
       >
-        <h2 className="font-playfair m-0 text-[clamp(22px,3vw,40px)] font-medium uppercase tracking-[0.18em] text-[#553c1b] sm:tracking-[0.22em]">
-          COUNTDOWN
+        <h2 className="great-vibes-regular m-0 text-4xl  text-[#553c1b] sm:tracking-[0.22em]">
+          Countdown
         </h2>
-        <p className="font-montserrat mb-[clamp(18px,2.4vw,28px)] mt-1.5 text-[clamp(10px,0.95vw,12.5px)] font-medium uppercase tracking-[0.18em] text-[#7c623d] sm:tracking-[0.22em]">
+        <p className="cormorant-upright-regular mb-[clamp(18px,2.4vw,28px)] mt-1.5 text-[clamp(10px,0.95vw,12.5px)] font-medium uppercase tracking-[0.18em] text-[#7c623d] sm:tracking-[0.22em]">
           A TIMELESS MOMENT AWAITS US
         </p>
 
-        <div className="grid grid-cols-4 items-start justify-items-center gap-1.5 sm:gap-[clamp(14px,2.2vw,28px)]">
+        <div className="grid grid-cols-4 items-start justify-items-center gap-1.5 sm:gap-[clamp(14px,2.2vw,28px)] mt-12">
           {countdown.map((item) => (
             <div
               key={item.key}
@@ -316,9 +391,7 @@ export default function MarriageCountdown({
         </div>
 
         <div className="font-montserrat mt-[clamp(16px,2.2vw,26px)] inline-block rounded-full border border-[rgba(206,174,102,0.45)] bg-white/90 px-[clamp(14px,2vw,22px)] py-[clamp(6px,0.7vw,8px)] text-[clamp(9.5px,0.88vw,11.5px)] font-medium uppercase tracking-[0.15em] text-[#7c623d] shadow-[0_4px_14px_rgba(176,138,58,0.12)] sm:tracking-[0.18em]">
-          {allRevealed
-            ? "✦ JANUARY 15 • 12:00 PM ✦"
-            : "+ SCRATCH TO REVEAL +"}
+          {allRevealed ? "✦ 30 JANUARY 2027 ✦" : "+ SCRATCH TO REVEAL +"}
         </div>
       </div>
 
