@@ -25,22 +25,9 @@ const JOURNEY_EVENTS = [
   {
     title: "30th January 2027",
     meta: <>Bhaat Nanihaal ka!: 11 am onwards followed by lunch</>,
-    meta2: (
-      <>
-        Sehra Bandi Shubh Ashish!: 4pm 
-      </>
-    ),
-    meta3: (
-      <>
-       
-        Baraat Prasthan- 8pm 
-      </>
-    ),
-     meta4: (
-      <>
-        Pheras- Janmon ke Vaade!: 12:30 am
-      </>
-    ),
+    meta2: <>Sehra Bandi Shubh Ashish!: 4pm</>,
+    meta3: <>Baraat Prasthan- 8pm</>,
+    meta4: <>Pheras- Janmon ke Vaade!: 12:30 am</>,
     side: "left",
     top: "46%",
     threshold: 0.44,
@@ -137,19 +124,19 @@ export default function WeddingJourney({
                 <h3 className="font-playfair m-0 mb-0.5 text-[17px] font-semibold text-[#4f3b21]">
                   {ev.title}
                 </h3>
-               <ul className="m-0 list-none space-y-1 p-0">
-  {[ev.meta, ev.meta2, ev.meta3, ev.meta4].map(
-    (item, index) =>
-      item && (
-        <li
-          key={index}
-          className="list-inside list-disc font-montserrat text-[clamp(10.5px,0.95vw,14px)] leading-tight text-[#705a3c]"
-        >
-          {item}
-        </li>
-      )
-  )}
-</ul>
+                <ul className="m-0 list-none space-y-1 p-0">
+                  {[ev.meta, ev.meta2, ev.meta3, ev.meta4].map(
+                    (item, index) =>
+                      item && (
+                        <li
+                          key={index}
+                          className="list-inside list-disc font-montserrat text-[clamp(10.5px,0.95vw,14px)] leading-tight text-[#705a3c]"
+                        >
+                          {item}
+                        </li>
+                      ),
+                  )}
+                </ul>
               </div>
             );
           })}
@@ -166,7 +153,7 @@ export default function WeddingJourney({
             Location
           </h3>
           <a
-            href="https://maps.google.com/?q=Your+Location"
+            href="https://maps.app.goo.gl/UTphGCX9sULxtWcS6"
             target="_blank"
             rel="noopener noreferrer"
             className="pointer-events-auto font-playfair m-0 mb-0.5 text-[11px] text-[#4f3b21] cursor-pointer hover:underline"

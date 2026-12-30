@@ -17,7 +17,7 @@ export default function Venue() {
           Location
         </h3>
         <a
-          href="https://maps.google.com/?q=Your+Location"
+          href="https://maps.app.goo.gl/UTphGCX9sULxtWcS6"
           target="_blank"
           rel="noopener noreferrer"
           className="pointer-events-auto font-playfair m-0 mb-0.5 text-[11px] text-[#4f3b21] cursor-pointer hover:underline"
@@ -41,7 +41,7 @@ export default function Venue() {
         />
         <div className="flex flex-col items-center justify-center mt-2">
           <a
-            href="https://maps.app.goo.gl/F719bCPA9HnGmNmt8"
+            href="#"
             target="_blank"
             rel="noopener noreferrer"
             className="mt-4 w-50 rounded-full border border-[#A84138] bg-[#A84138] px-2 py-2 lg:px-16 lg:py-2.5 md:px-16 md:py-2.5 text-[12px] md:text-[17px] text-center jacques-francois-regular tracking-widest text-white transition-all duration-300 hover:bg-[#473c26] hover:text-white md:w-auto md:text-4xl lg:text-[20px]"
