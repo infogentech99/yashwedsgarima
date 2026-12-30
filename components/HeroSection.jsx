@@ -58,7 +58,7 @@ export default function HeroSection({ sectionRef, progress, onMediaLoad }) {
         }`}
       />
       <div
-        className="pointer-events-none absolute left-1/2 z-[3] w-[44%] -translate-y-[55svh] origin-[50%_84%] will-change-[transform,top] sm:w-[36%] sm:translate-y-0"
+        className="pointer-events-none absolute left-1/2 z-[3] w-[44%] -translate-y-[65svh] origin-[50%_84%] will-change-[transform,top] sm:w-[36%] sm:translate-y-0"
         style={{
           top: `${boatTop}%`,
           transform: `translate3d(-50%, -84%, 0) scale(${boatScale})`,
