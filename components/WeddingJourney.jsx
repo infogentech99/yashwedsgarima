@@ -9,14 +9,14 @@ const JOURNEY_EVENTS = [
         Mehendi: 1 pm onwards
       </>
     ),
-    meta2: "Tilak Samaroh: 7 pm onwards",
+    meta2: <>Tilak Samaroh:<br/> 7 pm onwards</>,
     side: "left",
     top: "4%",
     threshold: 0.12,
   },
   {
     title: "29th January 2027",
-    meta: <>Haldi Rangon ki: 10 am onwards followed by Lunch</>,
+    meta: <>Haldi Rangon ki:<br/> 10 am onwards <br/>followed by Lunch</>,
     meta2: "Sagai and Sangeet Bella: 7 pm onwards",
     side: "right",
     top: "25%",
@@ -24,10 +24,10 @@ const JOURNEY_EVENTS = [
   },
   {
     title: "30th January 2027",
-    meta: <>Bhaat Nanihaal ka: 11 am onwards followed by lunch</>,
-    meta2: <>Sehra Bandi Shubh Ashish: 4pm</>,
-    meta3: <>Baraat Prasthan- 8pm</>,
-    meta4: <>Pheras- Janmon ke Vaade: 12:30 am</>,
+    meta: <>Bhaat Nanihaal ka:<br/> 11 am onwards <br/>followed by lunch</>,
+    meta2: <>Sehra Bandi Shubh Ashish:<br/> 4pm onwards</>,
+    meta3: <>Baraat Prasthan- <br/>8pm onwards</>,
+    meta4: <>Pheras- Janmon ke Vaade: <br/>12:30 am onwards</>,
     side: "left",
     top: "46%",
     threshold: 0.44,

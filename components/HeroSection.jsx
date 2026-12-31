@@ -147,14 +147,14 @@ export default function HeroSection({ sectionRef, progress, onMediaLoad }) {
           Grand S/o Late Shrimati Bhagirathi Sharma And Late Shri Laxmi Chand
           Sharma
         </p>
-        <p className="mt-3 text-[20px] leading-[1.2] tracking-[0.03em] text-white ">
-          And
+        <p className="mt-3 text-[20px] leading-[1.2] tracking-[0.03em] text-white cormorant-upright-regular ">
+          With
         </p>
         <img
           src="/garima_name.png"
           alt="Bride hand"
           onLoad={onMediaLoad}
-          className="w-1/2 mx-auto"
+          className="w-1/2 mx-auto mt-2"
         />
         <p className="m-0 text-[16px] leading-[1.4] text-white cormorant-upright-regular ">
           D/o Shrimati Geeta Sharma And Shri Lalit Kumar Sharma

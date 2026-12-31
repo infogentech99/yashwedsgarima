@@ -9,28 +9,51 @@ import { EffectCards } from "swiper/modules";
 export default function Story() {
   const [activeIndex, setActiveIndex] = useState(0);
   const testimonial = [
-    "/image_n1.webp",
-    "/image_n2.webp",
-    "/image_n3.webp",
     "/image_n4.webp",
+    "/image_n1.webp",
+    "/image_n3n.webp",
+    "/image_n3.webp",
+    "/image_n5.webp",
+    "/image_n6.webp",
+    "/image_n2.webp",
+    "/image_n7.webp",
+    "/image_n8.webp",
   ];
 
   const stories = [
     {
       description:
-        "Somewhere between conversations and shared playlists, a friendship began. Little did we know, we were writing the first pages of our favourite story.",
+        "Street food dates, late night walks and dreamy talks brought two souls together.",
+    },
+    {
+      description: "The eyes that sparkle brighter than the stars.",
     },
     {
       description:
-        "Music, long drives and, most importantly, coffee! We discovered a shared love for life’s little joys and found ourselves enjoying them even more together.",
+        "No matter what life brings, they promised to always walk together.",
     },
     {
       description:
-        "He had a little secret — he had a crush on me! He took a chance, asked me out, and I said yes. Best decision of my life.",
+        "Ready to dance with each-other always, even in the fridge lights.",
     },
     {
       description:
-        "From friends to forever, our journey has been filled with laughter, adventures and countless cups of coffee. Now, we’re ready for our most beautiful chapter yet.",
+        "Always celebrating each others smallest wins, appreciating eachother every moment.",
+    },
+    {
+      description: "Understanding eachother even when no words are said.",
+    },
+    {
+      description:
+        "Cherishing everymoment, like its a new one everytime, even when the moment happens for 1000th of time.",
+    },
+    {
+      description:
+        "A love story, that started with late night dal tadka dinner.",
+    },
+    {
+      description:
+        "Making a promise to find each-other, every-time becoming soul mates in every life. That is #yarimazragasaga",
     },
   ];
 

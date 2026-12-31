@@ -271,7 +271,7 @@ export default function Home() {
               </p>
 
               <p className="m-0 text-[24px] leading-[1.4] tracking-[0.03em] text-[#806044] playfair-display">
-                Humale Mamu ki shaadi mein zalul zalul aana.
+                Our Mamu is Getting Married but we are Team Mami 
               </p>
 
               <p className="m-0 text-[24px] leading-[1.4] tracking-[0.03em] text-[#806044] playfair-display">
