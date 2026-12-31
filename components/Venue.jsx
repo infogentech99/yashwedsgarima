@@ -1,3 +1,4 @@
+import RSVPForm from "./RSVPForm";
 export default function Venue() {
   return (
     <section
@@ -26,7 +27,10 @@ export default function Venue() {
         </a>
         <img src="/venue.webp" alt="image" className="h-full mt-20" />
 
-        <h2 className="great-vibes-regular m-0 mb-[clamp(6px,1vw,12px)] text-2xl font-medium tracking-[0.16em] text-[#544026] sm:tracking-[0.18em] mt-20">
+
+        <RSVPForm/>
+
+        <h2 className="great-vibes-regular m-0 mb-[clamp(6px,1vw,12px)] text-2xl font-medium tracking-[0.16em] text-[#544026] sm:tracking-[0.18em] mt-18">
           Follow Our Wedding Journey
         </h2>
         <p className="cormorant-upright-regular m-0 text-[15px] px-3  text-[#6f593b]">
