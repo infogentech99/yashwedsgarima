@@ -42,7 +42,7 @@ New Wedding RSVP
 Name: ${name.trim()}
 Phone: ${countryCode.trim()} ${phone.trim()}
 
-Arrival Details:
+Date, Time & Number of Guests:
 ${arrivalDetails?.trim() || "Not provided"}
 
 Blessing Message:
