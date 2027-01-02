@@ -63,7 +63,7 @@ export default function Story() {
         Our Story
       </h2>
       <p className="text-[18px] md:text-2xl text-[#5A4D33] cormorant-upright-regular tracking-[2px] font-semibold">
-        The Beginning of Us
+        The Untold Beginning
       </p>
 
       <p className="mt-2 jacques-francois-regular text-[14px] md:text-[24px]  uppercase tracking-[4px]  text-[#5A4D33CC]  text-center">

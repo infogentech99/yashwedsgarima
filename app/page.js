@@ -161,7 +161,8 @@ export default function Home() {
 
       <audio ref={audioRef} src="/song.mp3" loop preload="auto" playsInline />
 
-      <div className="fixed bottom-20 right-2 z-50 flex flex-col items-center">
+      {/* <div className="fixed bottom-20 right-2 z-50 flex flex-col items-center "> */}
+      <div className="fixed bottom-4 left-1/2 -translate-x-1/2 z-50 flex flex-col items-center">
         <button
           type="button"
           onClick={() => {
@@ -173,7 +174,7 @@ export default function Home() {
           className="flex flex-col items-center gap-2 text-[#BC610A]"
           aria-label="Scroll down to explore"
         >
-          <span className="flex h-12 w-5 items-center justify-center rounded-full border-2 border-[#BC610A]  cursor-pointer">
+          <span className="flex h-10 w-4 items-center justify-center rounded-full border-2 border-[#BC610A]  cursor-pointer">
             <svg
               width="24"
               height="24"
@@ -240,26 +241,17 @@ export default function Home() {
           <ParchmentScroll className="md:mt-20 mt-10">
             <div className="flex max-w-[450px] flex-col items-center gap-4 md:gap-3.5 text-center text-[#46270e]">
               <p className="m-0 text-[24px] leading-[1.4] tracking-[0.03em] text-[#806044] playfair-display">
-                A celebration of love is just around the corner, and it wouldn't
-                be complete without you!
+                Together let’s create unforgettable and wonderful memories filled with precious moments, soulful music, dance of joy and forever love! Your presence and blessings would make this event special!
+
               </p>
 
-              <p className="m-0 text-[24px] leading-[1.3] tracking-[0.03em] text-[#806044] playfair-display">
-                Come be a part of our happiness as we create wonderful memories
-                filled with joyful moments, soulful music, laughter, and
-                dancing. Your presence will make every celebration even more
-                special.
-              </p>
-
+              
               <p className="m-0 text-[24px] leading-[1.4] tracking-[0.03em] text-[#806044] playfair-display">
-                Blessings of Late Sh. Mukesh Kumar Sharma
+                Heavenly blessings of Late Shri Mukesh Kumar Sharma
               </p>
 
               <p className="text-[24px] leading-[1.4] tracking-[0.03em] text-[#806044] playfair-display">
-                And with
-              </p>
-              <p className=" text-[24px] leading-[1.2] tracking-[0.03em] text-[#806044] playfair-display">
-                With Love & Gratitude,
+                With Love & Gratitude!
               </p>
 
               <p className=" text-[24px] leading-[1.3] text-[#806044] playfair-display">

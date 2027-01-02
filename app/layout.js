@@ -12,12 +12,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata= {
-  metadataBase: new URL("https://yashwedsgarima.vercel.app/"),
+  metadataBase: new URL("https://yashwedsgarima1.vercel.app/"),
 
   openGraph: {
     title: "Yash weds Garima",
     description: "Join as they begin their forever. 28, 29 & 31 Jan 2027",
-    url: "https://yashwedsgarima.vercel.app/",
+    url: "https://yashwedsgarima1.vercel.app/",
     siteName: "InviteArc",
     images: [
       {
@@ -39,7 +39,7 @@ export const metadata= {
   },
 
  other: {
-    "og:image:secure_url": "https://yashwedsgarima.vercel.app/og.jpg",
+    "og:image:secure_url": "https://yashwedsgarima1.vercel.app/og.jpg",
     "og:image:type": "image/jpg",
   },
 };

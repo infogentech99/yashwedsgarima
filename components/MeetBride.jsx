@@ -87,9 +87,8 @@ export default function MeetBride({ sectionRef, progress, onMediaLoad }) {
           Garima Sharma 
         </p>
         <p className="font-playfair m-0 text-[11px] leading-[1.42] text-[#5d6f89] sm:leading-[1.45]">
-          A beautiful soul filled<br/>
-          with kindness, elegance and<br/>
-          endless aspirations.
+          Gorgeous, elegant, caring<br/> and harmonious soul.
+   
         </p>
       </div>
     </section>

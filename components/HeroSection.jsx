@@ -126,8 +126,17 @@ export default function HeroSection({ sectionRef, progress, onMediaLoad }) {
         }`}
       >
         <p className="mt-3 text-[13px] md:text-[23px] font-semibold uppercase tracking-[0.1em] text-white montserrat">
-          || श्री गणेशाय नमः || <br /> * ॐ वक्रतुंड महाकाय, सूर्यकोटि समप्रभ
-          निर्विघ्नं कुरु मे देव, सर्वकार्येषु सर्वदा
+          || श्री गणेशाय नमः ||
+        </p>
+
+        <p className="mt-3 text-[13px] md:text-[23px] font-semibold uppercase tracking-[0.1em] text-white montserrat">
+          ॐ वक्रतुंड महाकाय,
+          <br />
+          सूर्यकोटि समप्रभ।
+          <br />
+          निर्विघ्नं कुरु मे देव,
+          <br />
+          सर्वकार्येषु सर्वदा॥
         </p>
         <p className="my-3 text-[18px] leading-[1.4] tracking-[0.03em] text-white cormorant-upright-regular ">
           Sharma Family Cordially Invites You To Wedding Ceremony Of

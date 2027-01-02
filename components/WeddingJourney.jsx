@@ -17,7 +17,7 @@ const JOURNEY_EVENTS = [
   {
     title: "29th January 2027",
     meta: <>Haldi Rangon ki:<br/> 10 am onwards <br/>followed by Lunch</>,
-    meta2: "Sagai and Sangeet Bella: 7 pm onwards",
+    meta2: <>Sagai and Sangeet Bella: <br/>7 pm onwards</>,
     side: "right",
     top: "25%",
     threshold: 0.28,

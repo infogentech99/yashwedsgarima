@@ -117,7 +117,7 @@ export default function MeetGroom({
           Yash Sharma
         </p>
         <p className="font-playfair m-0 text-[11px] leading-[1.42] text-[#5d6f89] sm:leading-[1.45]">
-          A heart of gold, a spirit <br/> of joy and a love that <br/>knows no bounds.
+          Warm, rooted ,affectionate <br/>  and heart of gold.
         </p>
       </div>
     </section>
