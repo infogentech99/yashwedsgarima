@@ -165,13 +165,13 @@ export default function RSVPForm() {
           {/* Arrival information */}
           <div className="flex flex-col gap-2">
             <label htmlFor="arrivalDetails" className={labelClass}>
-              Date, Time &amp; Place of Arrival
+              Date, Time &amp; Number of Guests
             </label>
 
             <textarea
               id="arrivalDetails"
               name="arrivalDetails"
-              placeholder="Share your arrival date, time and place..."
+              placeholder="Share your arrival date, time and number of guests..."
               value={formData.arrivalDetails}
               onChange={handleChange}
               rows={3}
