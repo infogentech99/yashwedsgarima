@@ -15,7 +15,7 @@ export default function HeroSection({ sectionRef, progress, onMediaLoad }) {
   return (
     <section
       ref={sectionRef}
-      className="relative h-[150svh] min-h-[1500px] w-full overflow-hidden sm:h-auto sm:min-h-0"
+      className="relative h-[160svh] min-h-[1500px] w-full overflow-hidden sm:h-auto sm:min-h-0"
     >
       {/* Desktop Background Image */}
       <img
@@ -32,7 +32,7 @@ export default function HeroSection({ sectionRef, progress, onMediaLoad }) {
         src="/mobile_hero-river.webp"
         alt="Moonlit mountain valley and lotus river"
         onLoad={onMediaLoad}
-        className={`absolute inset-0 block sm:hidden h-[150svh] min-h-[1500px] w-full object-cover object-center transition-opacity duration-700 ${
+        className={`absolute inset-0 block sm:hidden h-[160svh] min-h-[1500px] w-full object-cover object-center transition-opacity duration-700 ${
           showSecondImage ? "opacity-0" : "opacity-100"
         }`}
       />
@@ -53,7 +53,7 @@ export default function HeroSection({ sectionRef, progress, onMediaLoad }) {
         alt=""
         aria-hidden="true"
         onLoad={onMediaLoad}
-        className={`block sm:hidden absolute inset-0 h-[150svh] min-h-[1500px] w-full object-cover object-center transition-opacity duration-700 ${
+        className={`block sm:hidden absolute inset-0 h-[160svh] min-h-[1500px] w-full object-cover object-center transition-opacity duration-700 ${
           showSecondImage ? "opacity-100" : "opacity-0"
         }`}
       />
@@ -114,7 +114,7 @@ export default function HeroSection({ sectionRef, progress, onMediaLoad }) {
         }`}
       >
         <img
-          src="/logo_c.png"
+          src="/logo_c.webp"
           alt="Wedding logo"
           onLoad={onMediaLoad}
           className="block h-auto w-full"
@@ -129,13 +129,13 @@ export default function HeroSection({ sectionRef, progress, onMediaLoad }) {
           || श्री गणेशाय नमः ||
         </p>
 
-        <p className="mt-3 text-[13px] md:text-[23px] font-semibold uppercase tracking-[0.1em] text-white montserrat">
+        <p className="mt-3 text-[13px] md:text-[23px] font-semibold uppercase text-white google-sans">
           ॐ वक्रतुंड महाकाय,
-          <br />
+         
           सूर्यकोटि समप्रभ।
           <br />
           निर्विघ्नं कुरु मे देव,
-          <br />
+          
           सर्वकार्येषु सर्वदा॥
         </p>
         <p className="my-3 text-[18px] leading-[1.4] tracking-[0.03em] text-white cormorant-upright-regular ">

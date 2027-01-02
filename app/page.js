@@ -12,6 +12,7 @@ import Story from "../components/Story";
 import Wardrobe from "../components/Wardrobe";
 import Venue from "../components/Venue";
 import ParchmentScroll from "../components/ParchmentScroll/ParchmentScroll";
+import IntroVideo from "../components/IntroVideo";
 function smoothStep(value, min, max) {
   const t = Math.min(1, Math.max(0, (value - min) / (max - min)));
   return t * t * (3 - 2 * t);
@@ -160,9 +161,8 @@ export default function Home() {
       </button>
 
       <audio ref={audioRef} src="/song.mp3" loop preload="auto" playsInline />
-
-      {/* <div className="fixed bottom-20 right-2 z-50 flex flex-col items-center "> */}
-      <div className="fixed bottom-4 left-1/2 -translate-x-1/2 z-50 flex flex-col items-center">
+<IntroVideo/>
+      <div className="fixed bottom-20 right-2 z-50 flex flex-col items-center ">
         <button
           type="button"
           onClick={() => {
